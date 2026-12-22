@@ -1,0 +1,35 @@
+{
+    "name": "Panelain",
+    "short_name": "Panelain",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FAF6F1",
+    "theme_color": "#7A4419",
+    "description": "Aplicación móvil Panelain para gestión de producción e inventario de panela.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
